@@ -11,9 +11,24 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
+ //head
+ 
+  fill(231, 242, 10)
+  ellipse (227,152,200,200,)
+ //eyes
+  fill(0,0,0)
 
-  
+ellipse(194,130,27,38)
+ellipse(275,130,27,38)
+ 
+ //lips
+ fill(255, 42, 0)
+ rect(215,182,40,20)
+ rect(215,200,40,20)
+ 
+
+
+
 
 }
 
